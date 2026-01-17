@@ -1,0 +1,35 @@
+import pygame
+
+# Screen settings
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+FPS = 60
+TITLE = "Greenland Guardian: Armored Bear"
+
+# Colors
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+BLUE = (100, 149, 237)  # Cornflower Blue
+CYAN = (0, 255, 255)
+ICE_BLUE = (200, 240, 255)
+SNOW_WHITE = (245, 250, 255)
+RED = (220, 20, 60)
+GREEN = (34, 139, 34)
+GRAY = (128, 128, 128)
+DARK_GRAY = (64, 64, 64)
+GOLD = (255, 215, 0)
+BROWN = (139, 69, 19)
+DARK_BLUE = (0, 0, 139) # Dark Blue for Title
+
+# Physics
+GRAVITY = 0.8
+PLAYER_SPEED = 5
+PLAYER_JUMP = -16
+ARMORED_SPEED_BONUS = 2
+ARMORED_JUMP_BONUS = -2
+
+# Gameplay
+PLAYER_HEALTH = 100
+ARMORED_HEALTH_BONUS = 100
+BULLET_SPEED = 10
+ENEMY_SPEED = 2

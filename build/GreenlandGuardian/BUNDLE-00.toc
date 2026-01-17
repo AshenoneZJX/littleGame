@@ -1,0 +1,3 @@
+([('GreenlandGuardian',
+   '/Users/ashenone/Desktop/Code/littleGame/dist/GreenlandGuardian',
+   'EXECUTABLE')],)
